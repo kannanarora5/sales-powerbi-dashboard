@@ -24,7 +24,7 @@ An interactive Power BI dashboard analyzing superstore sales data across time, p
 
 ## How to View
 
-[Open the live dashboard](...)
+[Open the live dashboard](dashboard_overview.png)
 
 ## Key Insights
 
