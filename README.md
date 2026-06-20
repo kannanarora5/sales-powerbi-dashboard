@@ -14,6 +14,7 @@ An interactive Power BI dashboard analyzing superstore sales data across time, p
 - **Sales Trend**: Monthly sales over 4 years (2014-2017)
 - **Category Breakdown**: Technology leads revenue, followed by Furniture and Office Supplies
 - **Interactive Filters**: Filter all visuals by Order Date
+- Furniture category generates 2.49% profit margin vs 17% for Technology and Office Supplies, indicating discount-driven revenue erosion
 
 ## Technologies Used
 
